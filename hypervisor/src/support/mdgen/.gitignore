@@ -1,0 +1,11 @@
+allocate.o
+fatal.o
+mdlex.o
+mdmain.o
+mdparse.o
+output_bin.o
+output_dot.o
+output_text.o
+vfatal.o
+warning.o
+org
