@@ -51,7 +51,7 @@ TOP=../..
 include $(TOP)/Makefile.master
 IFLAGS = -I$(SUN_INC) -I$(COMMON_INC)
 #CFLAGS = $(IFLAGS) $(DEBUG)
-CFLAGS = $(IFLAGS) $(DEBUG) -D__linux__
+CFLAGS = $(IFLAGS) $(DEBUG) -D__linux__ -std=c18 -D_POSIX_C_SOURCE=200809L
 LEX=env PATH=/pkg/gnu/bin:$$PATH flex
 LIBS =
 DEBUG=-g
